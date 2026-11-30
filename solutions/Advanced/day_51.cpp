@@ -35,16 +35,9 @@ int main() {
 
     if(multiply == 3) cout<<nums[0]*nums[1]*nums[2]*nums[3];
     else if(multiply == 2) {
-        long long temp = nums[0] * nums[1];
-        vector<long long> remaining = {temp, nums[2], nums[3]};
-        sort(remaining.begin(), remaining.end());
-        temp = remaining[0] * remaining[1];
-        cout << temp + remaining[2] << endl;
-
+        cout<<nums[0]*nums[3]+nums[1]*nums[2]<<endl;
     } else if(multiply == 1) {
-        int temp = nums[0]*nums[1];
-
-        cout<<temp + nums[2] + nums[3]<<endl;
+        cout<<nums[0]*nums[1]+ nums[2] + nums[3]<<endl;
     } else {
         cout<<nums[0]+nums[1]+nums[2]+nums[3]<<endl;
     }
